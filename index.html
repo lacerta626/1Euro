@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 Euro Specialty Coffee | 리뉴얼</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">1EURO<span>COFFEE</span></div>
+                <ul class="nav-links">
+                    <li><a href="#brand">Brand</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#membership">Membership</a></li>
+                    <li><a href="#store">Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Everyday <br><span style="color:var(--accent)">Specialty</span></h1>
+            <p class="reveal">단돈 1유로의 가치로 만나는 가장 완벽한 한 잔</p>
+            <a href="#menu" class="btn-primary reveal">전체 메뉴 보기</a>
+        </div>
+    </section>
+
+    <!-- 1. Brand Essence -->
+    <section id="brand" class="section-padding">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center;">
+                <div style="flex: 1; min-width: 300px;" class="reveal">
+                    <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 25px;">원유로의 가치<br>(The Value of 1 Euro)</h2>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 30px;">
+                        스페셜티 커피의 대중화를 슬로건으로, 고품질 원두와 합리적인 가격의 완벽한 조화를 추구합니다. 매일 아침 부담 없이 즐기는 프리미엄, 그것이 원유로가 약속하는 가치입니다.
+                    </p>
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=400" alt="Specialty Grade" style="width: 100%; border-radius: 20px;">
+                </div>
+                <div style="flex: 1; min-width: 300px;" class="reveal">
+                    <div style="background: var(--gray-100); padding: 50px; border-radius: 30px; border-left: 10px solid var(--accent);">
+                        <h3 style="margin-bottom: 15px;">Specialty Grade Coffee</h3>
+                        <p>우리는 상위 7% 스페셜티 생두를 엄선하여 직접 로스팅합니다. 합리적인 가격 뒤에는 타협하지 않는 품질에 대한 고집이 숨겨져 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Menu Showcase (Interactive) -->
+    <section id="menu" class="section-padding" style="background: var(--gray-100);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 10px;">오늘 당신의 선택</h2>
+                <p>Pick Your Flavor</p>
+            </div>
+
+            <div class="menu-tabs reveal">
+                <button class="tab-item active" onclick="filterMenu('all')">All</button>
+                <button class="tab-item" onclick="filterMenu('coffee')">Coffee</button>
+                <button class="tab-item" onclick="filterMenu('signature')">Signature</button>
+                <button class="tab-item" onclick="filterMenu('dessert')">Dessert</button>
+            </div>
+
+            <div class="menu-grid reveal">
+                <!-- Card 1 -->
+                <div class="menu-card" data-category="coffee">
+                    <div class="card-inner">
+                        <div class="card-img">
+                            <i class="fa-solid fa-mug-hot" style="font-size: 80px; color: #ddd;"></i>
+                        </div>
+                        <div class="card-info">
+                            <span class="calorie-badge">Best & New</span>
+                            <h4>시그니처 아메리카노</h4>
+                            <p>부드러운 산미와 묵직한 바디감의 조화</p>
+                            <strong>1,500원</strong>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="menu-card" data-category="signature">
+                    <div class="card-inner">
+                        <div class="card-img">
+                            <i class="fa-solid fa-droplet" style="font-size: 80px; color: #ddd;"></i>
+                        </div>
+                        <div class="card-info">
+                            <span class="calorie-badge">Signature</span>
+                            <h4>버터 스카치 라떼</h4>
+                            <p>달콤한 풍미가 입안 가득 퍼지는 시그니처</p>
+                            <strong>3,800원</strong>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="menu-card" data-category="dessert">
+                    <div class="card-inner">
+                        <div class="card-img">
+                            <i class="fa-solid fa-cookie" style="font-size: 80px; color: #ddd;"></i>
+                        </div>
+                        <div class="card-info">
+                            <span class="calorie-badge">New</span>
+                            <h4>벨기에 와플</h4>
+                            <p>겉바속촉, 커피와 완벽하게 어울리는 디저트</p>
+                            <strong>3,500원</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Membership -->
+    <section id="membership" class="section-padding">
+        <div class="container">
+            <div class="membership reveal">
+                <div class="membership-info">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">더 큰 즐거움, <br><span style="color:var(--accent)">원유로 멤버십</span></h2>
+                    <p style="margin-bottom: 40px; opacity: 0.8;">앱 다운로드 한 번으로 시작되는 특별한 혜택들을 만나보세요.</p>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">01</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem;">스탬프 10개당 1잔 무료</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.7;">매장 방문 시마다 차곡차곡 쌓이는 즐거움</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">02</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem;">생일 축하 쿠폰 증정</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.7;">가장 특별한 날, 원유로가 선물을 드립니다.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">03</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem;">등급별 추가 적립</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.7;">사용할수록 더 커지는 적립 혜택</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="membership-visual">
+                    <div class="floating-icon icon-1"><i class="fa-solid fa-stamp"></i></div>
+                    <div class="floating-icon icon-2"><i class="fa-solid fa-cake-candles"></i></div>
+                    <div class="floating-icon icon-3"><i class="fa-solid fa-percent"></i></div>
+                    <div style="background: white; padding: 20px; border-radius: 20px; text-align: center;">
+                        <i class="fa-solid fa-qrcode" style="font-size: 150px; color: var(--primary);"></i>
+                        <p style="color: var(--primary); font-weight: 700; margin-top: 10px;">APP DOWNLOAD</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Store Finder -->
+    <section id="store" class="section-padding">
+        <div class="container">
+            <div class="store-box reveal">
+                <h2 style="font-size: 2rem;">가장 가까운 원유로 찾기</h2>
+                <div class="counter-wrap">
+                    <p style="margin-bottom: 10px; font-weight: 700;">전국 매장 수</p>
+                    <div class="count-number" id="storeCounter">0</div>
+                </div>
+                <button class="btn-primary pulse-btn" style="border:none; cursor: pointer;">
+                    <i class="fa-solid fa-location-crosshairs"></i> 주변 매장 찾기
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Social Board -->
+    <section class="section-padding" style="background: var(--gray-100);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">#1EuroCoffee_Life</h2>
+            <div class="insta-grid reveal">
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=400" alt="Feed">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=400" alt="Feed">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=400" alt="Feed">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=400" alt="Feed">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 1Euro Specialty Coffee. 리뉴얼 디자인 보강안.</p>
+    </footer>
+</body>
+</html>
